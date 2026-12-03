@@ -1,5 +1,7 @@
 # Format danych i statystyki
 
+Źródłem raportu są pliki usługi drukowania **etiGHOST** w systemie **etiLabel**. Folder `out` zawiera zlecenia wyjściowe, `error` zawiera zlecenia błędne, a opcjonalny `error/main.log` służy do analizy zdarzeń usługi.
+
 ## Od pliku do zlecenia
 
 Kluczem zlecenia jest ścieżka względna z nazwą pliku bez rozszerzenia. W automatycznym skanie klucz jest porównywany bez rozróżniania wielkości liter. Para TXT i ERR w tym samym katalogu tworzy jeden rekord. Dwa pliki o tej samej nazwie w różnych katalogach tworzą dwa rekordy. Samotne TXT i ERR również są uwzględniane. Nazwa głównego folderu określa status w raportach.
