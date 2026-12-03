@@ -1,5 +1,7 @@
 # Architektura wersji 1.1.2
 
+W systemie **etiLabel** usługą drukowania jest **etiGHOST**. Rejestr wydruków odczytuje z dysku pliki zleceń i dziennik tej usługi. Źródłem danych może być również kopia katalogów ze stanowiska.
+
 ## Cykl życia
 
 1. Natywny program Windows x64 ustala pełną ścieżkę własnego EXE i wskazuje ją procesowi potomnemu przez zmienną `REJESTR_WYDRUKOW_PATH`.
