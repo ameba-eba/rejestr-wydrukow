@@ -1,5 +1,7 @@
 # Budowanie, aktualizacja i historia
 
+Dokumentacja wydania 1.1.2 dotyczy aplikacji Rejestr wydruków dla systemu **etiLabel** z usługą drukowania **etiGHOST**. Numer wydania i nazwa pakietu ZIP odnoszą się do Rejestru wydruków.
+
 ## Mapa źródeł
 
 Poniższe ścieżki dotyczą drzewa deweloperskiego aplikacji. Archiwum dokumentacji można czytać samodzielnie. Do przebudowania EXE potrzebna jest oddzielna kopia źródeł z wymienionymi plikami.
