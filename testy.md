@@ -1,5 +1,7 @@
 # Test odbiorczy na fikcyjnych danych
 
+Test odwzorowuje pliki zleceń i dziennik usługi drukowania **etiGHOST** w systemie **etiLabel**. Do sprawdzenia odczytu i raportów wystarczy lokalny zestaw fikcyjnych danych.
+
 Utwórz pusty folder roboczy. W nim umieść kopię EXE. W PowerShell uruchom poniższe polecenia z tego folderu. Przykład zapisuje cztery pliki danych pod wskazanymi nazwami, dlatego użyj osobnego katalogu próbnego.
 
 ```powershell
