@@ -1,5 +1,7 @@
 # Diagnostyka
 
+Jeśli w Rejestrze wydruków brakuje oczekiwanego zlecenia z systemu **etiLabel**, sprawdź, czy jego plik znajduje się w `out` lub `error` właściwej usługi drukowania **etiGHOST**. Przy pracy na kopii katalogów sprawdź również datę jej wykonania.
+
 | Objaw | Co sprawdzić | Działanie |
 |---|---|---|
 | Konsola działa, karta się nie otwiera | Czy konsola wyświetla lokalny adres i port? | Wklej cały adres z bieżącej konsoli do Edge lub Chrome na tym samym komputerze. |
