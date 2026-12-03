@@ -2,6 +2,8 @@
 
 ## Wymagania i katalogi
 
+Na stanowisku z systemem **etiLabel** umieść `Rejestr_Wydrukow.exe` w katalogu usługi drukowania **etiGHOST**, obok analizowanych folderów `out` i `error`. Do analizy poza stanowiskiem zachowaj ten sam układ katalogów w kopii.
+
 Przygotuj Windows x64 z systemowym Windows PowerShell, środowiskiem .NET Framework obsługującym `Add-Type` oraz aktualną przeglądarką Edge lub Chrome. Użytkownik potrzebuje odczytu katalogu danych i możliwości zapisywania plików pobieranych z przeglądarki. Excel lub inny czytnik XLSX przydaje się do otwarcia gotowego raportu. Sam eksport odbywa się w przeglądarce.
 
 | Położenie względem EXE | Zawartość |
