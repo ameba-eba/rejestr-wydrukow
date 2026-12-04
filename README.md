@@ -1,6 +1,8 @@
 # Rejestr wydruków
 
-Rejestr wydruków to przenośna aplikacja dla Windows x64 do analizy zleceń etykietowania w systemie **etiLabel**. Czyta pliki zapisane przez usługę drukowania **etiGHOST** w folderach `out` i `error`. Pozwala wyszukać zlecenie, odczytać komunikat błędu i wyeksportować raport do Excela. Dokumentacja dotyczy wersji **1.1.2**, skompilowanej **3 grudnia 2026 r.** Autor aplikacji: **Robert Wojdat**.
+Rejestr wydruków to przenośna aplikacja dla Windows x64 do analizy zleceń etykietowania w systemie **etiLabel**. Czyta pliki zapisane przez usługę drukowania **etiGHOST** w folderach `out` i `error`. Pozwala wyszukać zlecenie, odczytać komunikat błędu i wyeksportować raport do Excela. Dokumentacja dotyczy wersji **1.2.0**, skompilowanej **4 grudnia 2026 r.** Autor aplikacji: **Robert Wojdat**.
+
+W zakładce **Instrukcja** znajdziesz skrót obsługi bezpośrednio w aplikacji: odczyt danych, filtry rekordów, raport okresowy, dziennik usługi i eksport do Excela. Instrukcja działa offline.
 
 ## Pierwsze uruchomienie
 
@@ -18,4 +20,4 @@ Rejestr wydruków to przenośna aplikacja dla Windows x64 do analizy zleceń ety
 | Sprawdzić wynik na powtarzalnym przykładzie | [Scenariusz odbioru](testy.md) |
 | Rozwiązać problem na stanowisku | [Diagnostyka](diagnostyka.md) |
 
-Przykłady w dokumentacji używają fikcyjnych danych. Pakiet dokumentacji zawiera pliki Markdown. Program jest dystrybuowany osobno jako `Rejestr_Wydrukow_1.1.2.zip`.
+Przykłady w dokumentacji używają fikcyjnych danych. Pakiet dokumentacji zawiera pliki Markdown. Program jest dystrybuowany osobno jako `Rejestr_Wydrukow_1.2.0.zip`.
