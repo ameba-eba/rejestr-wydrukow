@@ -1,4 +1,4 @@
-# Architektura wersji 1.1.2
+# Architektura wersji 1.2.0
 
 W systemie **etiLabel** usługą drukowania jest **etiGHOST**. Rejestr wydruków odczytuje z dysku pliki zleceń i dziennik tej usługi. Źródłem danych może być również kopia katalogów ze stanowiska.
 

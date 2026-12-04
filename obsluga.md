@@ -1,5 +1,9 @@
 # Obsługa stanowiska
 
+## Instrukcja w oknie programu
+
+Wybierz **Instrukcja** obok zakładki **Dziennik usługi**. Cztery części opisują wczytywanie danych, wyszukiwanie i eksport rekordów, raport okresowy oraz dziennik. Powrót do zakładki **Rekordy** zachowuje filtry. Instrukcja działa offline.
+
 ## Wymagania i katalogi
 
 Na stanowisku z systemem **etiLabel** umieść `Rejestr_Wydrukow.exe` w katalogu usługi drukowania **etiGHOST**, obok analizowanych folderów `out` i `error`. Do analizy poza stanowiskiem zachowaj ten sam układ katalogów w kopii.

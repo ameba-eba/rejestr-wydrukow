@@ -20,4 +20,4 @@ W zakładce **Instrukcja** znajdziesz skrót obsługi bezpośrednio w aplikacji:
 | Sprawdzić wynik na powtarzalnym przykładzie | [Scenariusz odbioru](testy.md) |
 | Rozwiązać problem na stanowisku | [Diagnostyka](diagnostyka.md) |
 
-Przykłady w dokumentacji używają fikcyjnych danych. Pakiet dokumentacji zawiera pliki Markdown. Program jest dystrybuowany osobno jako `Rejestr_Wydrukow_1.2.0.zip`.
+Przykłady w dokumentacji używają fikcyjnych danych. Pakiet dokumentacji zawiera pliki Markdown. Program jest dystrybuowany osobno jako [Rejestr_Wydrukow_1.2.0.zip](https://github.com/ameba-eba/rejestr-wydrukow/releases/download/v1.2.0/Rejestr_Wydrukow_1.2.0.zip).

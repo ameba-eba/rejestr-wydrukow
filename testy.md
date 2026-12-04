@@ -27,6 +27,7 @@ New-Item -ItemType Directory -Path out,error
 | Dziennik | Wybierz dzień 15.01.2026 i wyszukaj „koniec”. | Jeden pasujący wiersz. W raporcie okresowym dziennik nadal ma dwa wiersze. |
 | Granica dat | Oblicz raport tylko za 16.01.2026. | Zero zleceń. |
 | Odświeżenie | Dodaj kopię pierwszego TXT pod nazwą out/20260116T080000000Z.txt, następnie odśwież dane. | Trzy zlecenia ogółem. Raport tylko za 15.01 wciąż obejmuje dwa. |
+| Instrukcja | Ustaw filtr źródła, otwórz zakładkę Instrukcja i wróć do Rekordów. | Cztery części instrukcji są widoczne. Po powrocie filtr zachowuje wartość. Stopka wskazuje 1.2.0. |
 | Zakończenie | Zamknij kartę i konsolę. | Sesja kończy pracę. Ponowne uruchomienie odczytuje dane z dysku. |
 
 Ten scenariusz służy do odbioru na docelowym stanowisku. W projekcie wcześniej sprawdzono analizę danych i zgodność wygenerowanych skoroszytów poza Windows. Start finalnego EXE w Windows, wygląd ikony w Eksploratorze i działanie na firmowym obrazie systemu wymagają sprawdzenia na tym stanowisku.

@@ -1,6 +1,6 @@
 # Budowanie, aktualizacja i historia
 
-Dokumentacja wydania 1.1.2 dotyczy aplikacji Rejestr wydruków dla systemu **etiLabel** z usługą drukowania **etiGHOST**. Numer wydania i nazwa pakietu ZIP odnoszą się do Rejestru wydruków.
+Dokumentacja wydania 1.2.0 dotyczy aplikacji Rejestr wydruków dla systemu **etiLabel** z usługą drukowania **etiGHOST**. Numer wydania i nazwa pakietu ZIP odnoszą się do Rejestru wydruków.
 
 ## Mapa źródeł
 
@@ -17,6 +17,8 @@ Poniższe ścieżki dotyczą drzewa deweloperskiego aplikacji. Archiwum dokument
 | `orange/main.c`, `orange/link.py` | Launcher x64 i linkowanie obrazu PE |
 | `orange/art.png`, `orange/theme.css`, `orange/package.py` | Ikony, kolorystyka, nazwa wydania, stopka i końcowy pakiet |
 
+Treść zakładki „Instrukcja” znajduje się w `orange/instrukcja.html`. Skrypt `orange/package.py` osadza ją w stronie podczas budowania EXE.
+
 ## Kompilacja z pełnej kopii źródeł
 
 Referencyjne środowisko budowania to Linux x86-64, Python 3 z Pillow i bazą stref czasowych, GCC oraz GNU binutils. Potrzebne polecenia to `as`, `ld`, `objdump` i `gcc`. Linker musi obsługiwać emulację `i386pep`. Skrypty ustalają ścieżki względem bieżącego katalogu i zapisują wynik w `/mnt/data`. Uruchom je w kopii roboczej z zapisem do tego katalogu.
@@ -25,11 +27,11 @@ Referencyjne środowisko budowania to Linux x86-64, Python 3 z Pillow i bazą st
 mkdir -p /mnt/data
 python live/build.py
 (cd orange && python package.py)
-unzip -t /mnt/data/Rejestr_Wydrukow_1.1.2.zip
-unzip -l /mnt/data/Rejestr_Wydrukow_1.1.2.zip
+unzip -t /mnt/data/Rejestr_Wydrukow_1.2.0.zip
+unzip -l /mnt/data/Rejestr_Wydrukow_1.2.0.zip
 ```
 
-Skrypt pakujący tworzy zasoby ikon w rozmiarach 16–256 pikseli, linkuje EXE i dołącza część aplikacyjną. Zewnętrzny ZIP wydania 1.1.2 powinien zawierać wyłącznie `Rejestr_Wydrukow.exe`. Do budowania wariantu live nie potrzeba katalogów produkcyjnych ani historycznych indeksów.
+Skrypt pakujący tworzy zasoby ikon w rozmiarach 16–256 pikseli, linkuje EXE i dołącza część aplikacyjną. Zewnętrzny ZIP wydania 1.2.0 powinien zawierać wyłącznie `Rejestr_Wydrukow.exe`. Do budowania wariantu live nie potrzeba katalogów produkcyjnych ani historycznych indeksów.
 
 ## Nowa wersja
 
@@ -45,3 +47,4 @@ Skrypt pakujący tworzy zasoby ikon w rozmiarach 16–256 pikseli, linkuje EXE i
 | 1.1.0 | Stała stopka z autorem, wersją i datą kompilacji |
 | 1.1.1 | Zmiana nazwy produktu i prefiksów eksportu |
 | 1.1.2 | Nazwa „Rejestr wydruków”, nowe nazwy EXE i raportów, nazwisko autora w stopce |
+| 1.2.0 | Wbudowana zakładka „Instrukcja”, dostępna offline. Wydano 4 grudnia 2026 r. |
